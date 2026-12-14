@@ -14,9 +14,9 @@ omarchy theme install https://github.com/onelegdave/omarchy-cyberarchy-theme
 omarchy theme set "Cyberarchy"
 ```
 
-Install from the repository URL as above to get the wallpaper intros and the
-shell touches described below. An install by name from the theme browser
-brings the palette and the four wallpapers, but not the intro videos.
+Install from the repository URL as above to get the shell touches described
+below. An install by name from the theme browser brings the palette, the
+four wallpapers and their intros, but not those touches.
 
 ## Palette
 
